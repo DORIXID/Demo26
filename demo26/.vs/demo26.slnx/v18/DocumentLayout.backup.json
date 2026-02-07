@@ -1,0 +1,299 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\ordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|solutionrelative:demo26\\ordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|z:\\projects\\demoekz\\demo26\\\u043F\u0443\\demo26\\demo26\\ordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|solutionrelative:demo26\\ordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|solutionrelative:demo26\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|solutionrelative:demo26\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|solutionrelative:demo26\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|solutionrelative:demo26\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\edittovarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|solutionrelative:demo26\\edittovarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\edittovarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|solutionrelative:demo26\\edittovarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\addorderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|solutionrelative:demo26\\addorderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\addorderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|solutionrelative:demo26\\addorderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\usercontrolorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|solutionrelative:demo26\\usercontrolorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\usercontrolmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|solutionrelative:demo26\\usercontrolmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\usercontrolorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|solutionrelative:demo26\\usercontrolorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\addorderform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|solutionrelative:demo26\\addorderform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\edittovarform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|solutionrelative:demo26\\edittovarform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\usercontrolmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B46B07-E065-46A8-884B-9F42FB45B110}|demo26\\demo26.csproj|solutionrelative:demo26\\usercontrolmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 245,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\MainForm.cs",
+              "RelativeDocumentMoniker": "demo26\\MainForm.cs",
+              "ToolTip": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\MainForm.cs",
+              "RelativeToolTip": "demo26\\MainForm.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAA9wLYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T16:09:46.814Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\LoginForm.cs",
+              "RelativeDocumentMoniker": "demo26\\LoginForm.cs",
+              "ToolTip": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\LoginForm.cs",
+              "RelativeToolTip": "demo26\\LoginForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:39:14.786Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\LoginForm.cs",
+              "RelativeDocumentMoniker": "demo26\\LoginForm.cs",
+              "ToolTip": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "demo26\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:27:28.388Z",
+              "IsPinned": true,
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EditTovarForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\EditTovarForm.cs",
+              "RelativeDocumentMoniker": "demo26\\EditTovarForm.cs",
+              "ToolTip": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\EditTovarForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "demo26\\EditTovarForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T14:08:18.747Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EditTovarForm.cs",
+              "DocumentMoniker": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\EditTovarForm.cs",
+              "RelativeDocumentMoniker": "demo26\\EditTovarForm.cs",
+              "ToolTip": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\EditTovarForm.cs",
+              "RelativeToolTip": "demo26\\EditTovarForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T15:35:08.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\MainForm.cs",
+              "RelativeDocumentMoniker": "demo26\\MainForm.cs",
+              "ToolTip": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "demo26\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T14:03:11.444Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrdersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\OrdersForm.cs",
+              "RelativeDocumentMoniker": "demo26\\OrdersForm.cs",
+              "ToolTip": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\OrdersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "demo26\\OrdersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T14:25:51.463Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersForm.cs",
+              "DocumentMoniker": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\OrdersForm.cs",
+              "RelativeDocumentMoniker": "demo26\\OrdersForm.cs",
+              "ToolTip": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\OrdersForm.cs",
+              "RelativeToolTip": "demo26\\OrdersForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T14:32:34.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddOrderForm.cs",
+              "DocumentMoniker": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\AddOrderForm.cs",
+              "RelativeDocumentMoniker": "demo26\\AddOrderForm.cs",
+              "ToolTip": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\AddOrderForm.cs",
+              "RelativeToolTip": "demo26\\AddOrderForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T14:54:05.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddOrderForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\AddOrderForm.cs",
+              "RelativeDocumentMoniker": "demo26\\AddOrderForm.cs",
+              "ToolTip": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\AddOrderForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "demo26\\AddOrderForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T14:43:53.035Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserControlOrder.cs",
+              "DocumentMoniker": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\UserControlOrder.cs",
+              "RelativeDocumentMoniker": "demo26\\UserControlOrder.cs",
+              "ToolTip": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\UserControlOrder.cs",
+              "RelativeToolTip": "demo26\\UserControlOrder.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wCkAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T14:30:15.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserControlOrder.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\UserControlOrder.cs",
+              "RelativeDocumentMoniker": "demo26\\UserControlOrder.cs",
+              "ToolTip": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\UserControlOrder.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "demo26\\UserControlOrder.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T14:28:07.147Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserControlMain.cs",
+              "DocumentMoniker": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\UserControlMain.cs",
+              "RelativeDocumentMoniker": "demo26\\UserControlMain.cs",
+              "ToolTip": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\UserControlMain.cs",
+              "RelativeToolTip": "demo26\\UserControlMain.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwDoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T15:50:39.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddOrderForm.Designer.cs",
+              "DocumentMoniker": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\AddOrderForm.Designer.cs",
+              "RelativeDocumentMoniker": "demo26\\AddOrderForm.Designer.cs",
+              "ToolTip": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\AddOrderForm.Designer.cs",
+              "RelativeToolTip": "demo26\\AddOrderForm.Designer.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAnwOgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T15:05:39.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EditTovarForm.Designer.cs",
+              "DocumentMoniker": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\EditTovarForm.Designer.cs",
+              "RelativeDocumentMoniker": "demo26\\EditTovarForm.Designer.cs",
+              "ToolTip": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\EditTovarForm.Designer.cs",
+              "RelativeToolTip": "demo26\\EditTovarForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T15:52:55.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserControlMain.Designer.cs",
+              "DocumentMoniker": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\UserControlMain.Designer.cs",
+              "RelativeDocumentMoniker": "demo26\\UserControlMain.Designer.cs",
+              "ToolTip": "Z:\\PROJECTS\\demoEkz\\demo26\\\u041F\u0423\\demo26\\demo26\\UserControlMain.Designer.cs",
+              "RelativeToolTip": "demo26\\UserControlMain.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAM4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T17:24:54.828Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
